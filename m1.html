@@ -1,11 +1,11 @@
-<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M1 第一個流程｜n8n 生活自動化</title><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M1 第一個流程</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod cur" href="m1.html" aria-current="page"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M1｜第一個流程</h1><div class="meta"><span class="tag">按一下就產生一則假的早報</span><span class="tag">約 1 小時</span><span class="tag">先修：<a href="m0.html">M0</a></span><span class="tag">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</span></div><img class="banner" src="assets/img/m1.webp" alt="" width="1200" height="630"><h3 id="sec-1">成果與先修</h3>
+<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M1 第一個流程｜n8n 生活自動化</title><meta name="description" content="n8n 生活自動化 M1：第一個流程。按一下就產生一則假的早報"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M1 第一個流程</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod cur" href="m1.html" aria-current="page"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M1｜第一個流程</h1><p class="outcome">按一下就產生一則假的早報</p><div class="meta"><span class="tag">約 1 小時</span><span class="tag">先修：<a href="m0.html">M0</a></span></div><p class="tested">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</p><img class="banner" src="assets/img/m1.webp" alt="" width="1200" height="630"><h2 class="sec" id="sec-1">成果與先修</h2>
 <p>按一下手動執行，產生一則假的早報。
 先完成 M0。已經會設定欄位與查看執行結果的人可以從驗收開始。
 不用新帳號，主線費用 0 元。準備能開啟的本機 n8n 與本頁素材。</p>
-<h3 id="sec-2">白話觀念</h3>
+<h2 class="sec" id="sec-2">白話觀念</h2>
 <p><strong>Trigger</strong> 是讓流程開始的觸發條件，本課用 <strong>Manual Trigger</strong> 手動啟動。<strong>Node</strong> 是做一件事的節點。<strong>Item</strong> 是一筆資料，裡面可有好幾個欄位。<strong>Execution</strong> 是流程執行一次的紀錄。<strong>Edit Fields (Set)</strong> 可以填入或整理欄位。<strong>Expression</strong> 是執行時取資料的寫法，<code>{{ $json.欄位 }}</code> 在本課用來拿上一個節點交來的欄位。數字欄位選 <strong>Number</strong>，文字欄位選 <strong>String</strong>。</p>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-text">手動 → 假資料（1 個 Item）→ 早報文字（1 個 Item）</code></pre></div>
-<h3 id="sec-3">素材包</h3>
+<h2 class="sec" id="sec-3">素材包</h2>
 <ul>
 <li><a href="files/m1/main-start.json" download>main-start.json</a> 已放好手動與假資料，供主線接著做。</li>
 <li><a href="files/m1/main-done.json" download>main-done.json</a> 是假早報完成版。</li>
@@ -13,7 +13,7 @@
 <li><a href="files/m1/ex2-done.json" download>ex2-done.json</a> 是學習提醒完成版。</li>
 </ul>
 <p>使用 <strong>Import from File</strong> 讀入流程檔。位置見版本附頁。</p>
-<h3 id="sec-4">主線：假早報</h3>
+<h2 class="sec" id="sec-4">主線：假早報</h2>
 <p>把假股價與假匯率組成一則標示測試的早報，金額只作紀錄與提醒。</p>
 <table>
 <thead>
@@ -225,7 +225,7 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-5">小練習①：午餐記帳</h3>
+</details><h2 class="sec" id="sec-5">小練習①：午餐記帳</h2>
 <p>自行建立三個節點，把午餐品項與金額寫成支出草稿。</p>
 <table>
 <thead>
@@ -357,7 +357,7 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-6">小練習②：學習提醒</h3>
+</details><h2 class="sec" id="sec-6">小練習②：學習提醒</h2>
 <p>自行建立一則含姓名與讀書分鐘數的提醒。</p>
 <table>
 <thead>
@@ -488,12 +488,12 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-7">看懂執行紀錄</h3>
+</details><h2 class="sec" id="sec-7">看懂執行紀錄</h2>
 <p>打開 <strong>Executions</strong>，選擇剛剛的執行時間。位置見版本附頁。
 先看「假資料」輸出，再看「早報文字」輸入，確認兩邊同樣有 1 筆與三個欄位，最後比對 <code>report</code> 全句。
 刪除 <code>usd</code> 的那次執行，來源應缺少該欄位，最後文字應顯示「未提供」。</p>
 <p>故障驗收時打開失敗的「早報文字」，指出 <code>report</code> 的 <strong>Expression</strong> 引用出錯，記下錯誤訊息原文。修好後比對新的執行時間與輸出。</p>
-<h3 id="sec-8">驗收</h3>
+<h2 class="sec" id="sec-8">驗收</h2>
 <ul>
 <li class="check"> 正常。早報輸出 1 筆，<code>report</code> 為 <code>【測試早報】假想甲收盤 100 元｜美元 32.85</code>。</li>
 <li class="check"> 缺資料。刪除 <code>usd</code> 後顯示 <code>美元 未提供</code>，沒有用 0 代填，恢復欄位後重跑成功。</li>

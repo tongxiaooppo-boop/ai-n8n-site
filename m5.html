@@ -1,14 +1,14 @@
-<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M5 通知、憑證與檔案｜n8n 生活自動化</title><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M5 通知、憑證與檔案</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod cur" href="m5.html" aria-current="page"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M5｜通知、憑證與檔案</h1><div class="meta"><span class="tag">早報傳到 Telegram，數字記進 Excel</span><span class="tag">約 3 小時</span><span class="tag">先修：<a href="m4.html">M4</a></span><span class="tag">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</span></div><img class="banner" src="assets/img/m5.webp" alt="" width="1200" height="630"><h3 id="sec-1">成果與先修</h3>
+<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M5 通知、憑證與檔案｜n8n 生活自動化</title><meta name="description" content="n8n 生活自動化 M5：通知、憑證與檔案。早報傳到 Telegram，數字記進 Excel"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M5 通知、憑證與檔案</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod cur" href="m5.html" aria-current="page"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M5｜通知、憑證與檔案</h1><p class="outcome">早報傳到 Telegram，數字記進 Excel</p><div class="meta"><span class="tag">約 3 小時</span><span class="tag">先修：<a href="m4.html">M4</a></span></div><p class="tested">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</p><img class="banner" src="assets/img/m5.webp" alt="" width="1200" height="630"><h2 class="sec" id="sec-1">成果與先修</h2>
 <p>每天早上手機收到一則「生活早報」（Telegram），當天的股價與匯率另存成一個 Excel 檔。
 先完成 M4。已經有 Telegram Bot 與 Bot token 的人可以從「第 1 段」開始；已經會用憑證與子流程的人可以快速帶過第 1–3 段，但四條收集流程都要執行過，<code>snap</code> 裡有快照檔，第 4 段才讀得到。
 要準備 Telegram 帳號（手機號碼註冊，免費）；小練習②二選一，LINE 路線要 LINE 帳號，Google 關卡要 Google 帳號。主線費用 0 元；LINE 免費方案的推播則數與是否要綁信用卡以你的後台顯示為準（待查證）。時間約 3 小時，主線約 2.5 小時，支線另計。股價與匯率只供紀錄與提醒。</p>
-<h3 id="sec-2">白話觀念</h3>
+<h2 class="sec" id="sec-2">白話觀念</h2>
 <p><strong>Credential（憑證）</strong> 像把鑰匙放進 n8n 的保險箱，流程只寫「用哪一把」；匯出或分享流程 JSON 不會帶出鑰匙，所以匯入素材後要自己選憑證。Bot token、LINE token 只能貼在 Credential，不准貼進流程欄位、截圖或聊天訊息；外洩就到原平台重新發一把。<strong>子流程</strong> 是寫一次、讓很多流程呼叫的小流程；本課只教「呼叫寫好的」，要先 <strong>Publish</strong> 才能被呼叫。<strong>快照檔</strong> 是每條收集流程把結果存成的一個 CSV（同名覆蓋，只留最新），早報和 Excel 再去讀；某條來源壞了，其他照常，早報也能標出哪一行是舊的。n8n 只准讀寫 <code>.n8n-files</code> 資料夾（Docker 容器裡是 <code>/home/node/.n8n-files</code>，Windows 是 <code>C:\Users\&lt;你&gt;\.n8n-files</code>），超出範圍會報「Access to the file is not allowed.」。</p>
 <p>主線沒有一條長流程，而是 7 條小流程分工：</p>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-text">股、匯、警、聞（7:00）→ 存快照（呼叫子流程）→ snap/stock.csv、fx.csv…
 每日 Excel（7:10）：讀 stock、fx 快照 → 轉數字 → 存成 daily/日期.xlsx
 早報（7:10）：讀全部快照 → 合成一筆 → Telegram</code></pre></div>
-<h3 id="sec-3">素材包</h3>
+<h2 class="sec" id="sec-3">素材包</h2>
 <ul>
 <li><a href="files/m5/sub-snapshot-done.json" download>sub-snapshot-done.json</a>：快照寫入子流程（3 節點）。</li>
 <li><a href="files/m5/main-stock-done.json" download>main-stock-done.json</a>：「股」收集流程，已改成存快照。</li>
@@ -23,9 +23,9 @@
 <li><a href="files/m5/data-old-fx.csv" download>data-old-fx.csv</a>：舊的匯率快照，驗收「舊資料」用。</li>
 </ul>
 <p>用 <strong>Import from File</strong> 匯入，位置見版本附頁。匯入後要自己選憑證；有呼叫子流程的流程，要在「存快照」重新選子流程（素材裡是空的）。</p>
-<h3 id="sec-4">主線：早報傳到 Telegram、數字記進 Excel</h3>
+<h2 class="sec" id="sec-4">主線：早報傳到 Telegram、數字記進 Excel</h2>
 <p>先做準備，再依序完成五小段：快照寫入子流程、改「匯」、匯入股警聞、每日 Excel、早報。</p>
-<h4>準備：資料夾與 Telegram</h4>
+<h3 class="sub">準備：資料夾與 Telegram</h3>
 <ol>
 <li><p>建資料夾：在 <code>C:\Users\&lt;你&gt;\.n8n-files</code> 底下建 <code>snap</code>、<code>daily</code> 兩個資料夾。實測：Windows 上 n8n <strong>不會自動建子資料夾</strong>，沒建會報「The file or directory does not exist」。<br><span class="see">你應該看到</span><code>.n8n-files</code> 底下有 <code>snap</code>、<code>daily</code> 兩個空資料夾。</p>
 </li>
@@ -52,7 +52,7 @@
 <blockquote>
 <p>卡住了？getUpdates 回應是空的時先確認你已經對自己的 Bot 按過 <strong>Start</strong> 並傳過一句話；仍是空的原因（待查證）。</p>
 </blockquote>
-<h4>第 1 段：匯入快照寫入子流程</h4>
+<h3 class="sub">第 1 段：匯入快照寫入子流程</h3>
 <p>這個子流程負責把收到的資料存成一個 CSV 檔，之後四條收集流程都呼叫它。</p>
 <table>
 <thead>
@@ -161,7 +161,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h4>第 2 段：把「匯」改成存快照</h4>
+</details><h3 class="sub">第 2 段：把「匯」改成存快照</h3>
 <p>從 M4 的「匯」流程開始自己動手改，<code>main-fx-done.json</code> 當對照。「整理」改成 6 個快照欄位，最後加一個「存快照」。共 5 個節點：排程 → 抓匯率 → 最新一筆 → 整理 → 存快照。</p>
 <table>
 <thead>
@@ -445,7 +445,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h4>第 3 段：匯入股、警、聞三條</h4>
+</details><h3 class="sub">第 3 段：匯入股、警、聞三條</h3>
 <p>三條都是 M4 的流程換上快照欄位加存快照：股 5 節點、警 4 節點、聞 5 節點。匯入後每條的「存快照」都要<strong>重新選「M5 快照寫入」</strong>。</p>
 <p>三條的 <code>kind</code> 分別是 <code>stock</code>、<code>warn</code>、<code>news</code>，<code>value</code> 欄位在警、聞是 <code>{{ null }}</code>，其他欄位照下表：</p>
 <table>
@@ -1003,7 +1003,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h4>第 4 段：每日 Excel（進階）</h4>
+</details><h3 class="sub">第 4 段：每日 Excel（進階）</h3>
 <p>讀股價與匯率快照，轉成數字後存成一個以日期命名的 Excel 檔。</p>
 <table>
 <thead>
@@ -1223,7 +1223,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h4>第 5 段：早報傳到 Telegram</h4>
+</details><h3 class="sub">第 5 段：早報傳到 Telegram</h3>
 <p>把所有快照合成一筆，組成一則文字傳到手機。</p>
 <table>
 <thead>
@@ -1420,7 +1420,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h3 id="sec-5">小練習①：吃藥時間提醒</h3>
+</details><h2 class="sec" id="sec-5">小練習①：吃藥時間提醒</h2>
 <p>每天晚上 9 點傳一則時間提醒到 Telegram。只做時間提醒，不提供醫療建議；藥名、劑量照醫囑自己決定要不要寫進訊息，訊息會經過 Telegram。</p>
 <table>
 <thead>
@@ -1545,9 +1545,9 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h3 id="sec-6">小練習②：推播到 LINE 或寫進 Google</h3>
+</details><h2 class="sec" id="sec-6">小練習②：推播到 LINE 或寫進 Google</h2>
 <p>二選一：LINE 路線練習推播給自己；Google 關卡練習把快照數字寫進試算表。兩個分頁都要經歷「申請憑證」這一關，選一個做就好。</p>
-<div class="tabs"><div class="tab-bar" role="tablist" aria-label="選擇分頁"><button type="button" role="tab" data-tab="1" aria-selected="true">LINE 路線</button><button type="button" role="tab" data-tab="2" aria-selected="false">Google 關卡</button></div><div class="tab" data-tab="1" role="tabpanel"><h4>分頁：LINE 路線</h4>
+<div class="tabs"><div class="tab-bar" role="tablist" aria-label="選擇分頁"><button type="button" role="tab" data-tab="1" aria-selected="true">LINE 路線</button><button type="button" role="tab" data-tab="2" aria-selected="false">Google 關卡</button></div><div class="tab" data-tab="1" role="tabpanel"><h3 class="sub">分頁：LINE 路線</h3>
 <p>用 LINE 官方帳號的 Messaging API 傳一則訊息給自己。</p>
 <table>
 <thead>
@@ -1684,7 +1684,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details></div><div class="tab" data-tab="2" role="tabpanel"><h4>分頁：Google 關卡</h4>
+</details></div><div class="tab" data-tab="2" role="tabpanel"><h3 class="sub">分頁：Google 關卡</h3>
 <p>把快照裡的股價與匯率寫進 Google 試算表。</p>
 <table>
 <thead>
@@ -1845,11 +1845,11 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details></div></div><h3 id="sec-7">看懂執行紀錄</h3>
+</details></div></div><h2 class="sec" id="sec-7">看懂執行紀錄</h2>
 <p>打開 <strong>Executions</strong>。呼叫端和子流程在 Executions 是<strong>兩筆分開的紀錄</strong>；子流程出錯時，呼叫端的「存快照」也會紅，要兩筆都看。</p>
 <p>讀檔節點一個檔＝一筆，解開CSV 一列＝一筆。每日 Excel 看讀快照 2 筆、解開CSV 3 筆、轉數字 3 筆、寫檔 1 筆；早報看讀快照至少 4 筆、合成一筆 1 筆，並點開傳到Telegram 檢查文字裡沒有 <code>undefined</code>。</p>
 <p>Telegram、LINE 失敗時節點是紅色的，<strong>沒有送出就不算成功</strong>；手機有沒有收到，要和紀錄一起看。不能只看有沒有綠燈。</p>
-<h3 id="sec-8">驗收</h3>
+<h2 class="sec" id="sec-8">驗收</h2>
 <ul>
 <li class="check"> 正常 N。手機收到早報，股價與匯率每行有資料日期；今天的 Excel 打得開，<code>value</code> 是數字、可以加總。</li>
 <li class="check"> 缺資料 M。把「匯」的抓匯率網址暫時換成 <code>http://localhost:5678/webhook/mock?status=200</code>，執行「匯」再執行「早報」，美元那行是「・美元 資料不足」，不是 0。測完網址改回，重跑「匯」。</li>

@@ -1,11 +1,11 @@
-<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M9 上線與維護｜n8n 生活自動化</title><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M9 上線與維護</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod cur" href="m9.html" aria-current="page"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M9｜上線與維護</h1><div class="meta"><span class="tag">早報正式跑一週，備份還原後照常運作</span><span class="tag">約 1 小時＋試跑一週</span><span class="tag">先修：<a href="m6.html">M6</a></span><span class="tag">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</span></div><img class="banner" src="assets/img/m9.webp" alt="" width="1200" height="630"><h3 id="sec-1">成果與先修</h3>
+<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M9 上線與維護｜n8n 生活自動化</title><meta name="description" content="n8n 生活自動化 M9：上線與維護。早報正式跑一週，備份還原後照常運作"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M9 上線與維護</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod cur" href="m9.html" aria-current="page"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M9｜上線與維護</h1><p class="outcome">早報正式跑一週，備份還原後照常運作</p><div class="meta"><span class="tag">約 1 小時＋試跑一週</span><span class="tag">先修：<a href="m6.html">M6</a></span></div><p class="tested">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</p><img class="banner" src="assets/img/m9.webp" alt="" width="1200" height="630"><h2 class="sec" id="sec-1">成果與先修</h2>
 <p>早報正式跑一週，並做過一次「備份、隔離還原、確認能用」。
 先完成 M6（錯誤流程要先上線）；早報和快照流程用 M5 做好的。已經會匯出匯入的人，可以直接從第 3 段「隔離還原」開始。
 不用新帳號；主線沿用 M5 的 Telegram。費用 0 元，約 1 小時操作，加上一週觀察。</p>
 <blockquote>
 <p>⚠️ <strong>安全提醒</strong>：備份資料夾裡有憑證加上金鑰，等於整串鑰匙。不要放到公開或分享給別人的雲端資料夾，不要 commit 到 GitHub；放隨身碟或加密的地方（加密方法待查證，先記住原則）。不測 Webhook 的時候關掉 ngrok（M7）；n8n 要有登入密碼；匯出時<strong>不要用</strong> <code>--decrypted</code>，它會把所有 token 和密碼用明文寫成檔案。</p>
 </blockquote>
-<h3 id="sec-2">白話觀念</h3>
+<h2 class="sec" id="sec-2">白話觀念</h2>
 <p>四件事，各一句話記住：</p>
 <ol>
 <li><strong>上線＝Publish 加上電腦要開著</strong>：自架的 n8n 跑在你的電腦上，電腦睡著或 n8n 關掉，排程就不會跑。</li>
@@ -14,7 +14,7 @@
 <li><strong>升級前先備份、先在副本試</strong>：同一份測試檔，新舊版結果一樣才升級正式版。</li>
 </ol>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-text">正式版 →（匯出流程、憑證＋抄下金鑰＋複製 .n8n-files）→ 備份資料夾 →（帶金鑰匯入）→ 副本（另一個埠）→ 確認 → 才切換</code></pre></div>
-<h3 id="sec-3">素材包</h3>
+<h2 class="sec" id="sec-3">素材包</h2>
 <ul>
 <li><a href="files/m9/ex1-done.json" download>ex1-done.json</a>：家用記帳還原（3 節點）。</li>
 <li><a href="files/m9/ex2-done.json" download>ex2-done.json</a>：升級前後試跑（3 節點）。</li>
@@ -24,9 +24,9 @@
 <li>主線的早報流程用 M5 的 <code>main-report-done.json</code>，M9 不另做新流程。</li>
 </ul>
 <p>兩個小練習的流程匯入後不需要憑證。兩份測試資料先放進 <code>.n8n-files\m9\</code>（Windows：<code>C:\Users\&lt;你&gt;\.n8n-files\m9\</code>，資料夾要自己建）。npx 版的路徑換法照 M5：把素材裡的 <code>/home/node/.n8n-files/m9/…</code> 改成 <code>C:/Users/&lt;你&gt;/.n8n-files/m9/…</code>。</p>
-<h3 id="sec-4">主線：早報正式跑一週</h3>
+<h2 class="sec" id="sec-4">主線：早報正式跑一週</h2>
 <p>分三段：先把早報全部上線，再備份，最後在另一個資料夾隔離還原。第 1 段之後要觀察一週。</p>
-<h4>第 1 段：上線清單</h4>
+<h3 class="sub">第 1 段：上線清單</h3>
 <p>早報流程用 M5 的版本，節點照 M5 第 5 段：</p>
 <table>
 <thead>
@@ -210,17 +210,17 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h4>第 1 段之後的一週</h4>
+</details><h3 class="sub">第 1 段之後的一週</h3>
 <p>每天打開 <code>week-log.csv</code> 填一列：早報幾點到、每個來源的資料日期、有沒有 ⚠舊資料、有沒有收到錯誤通知、失敗的是哪個節點、有沒有補跑。補跑的做法：手動執行那一條收集流程，再手動跑早報。</p>
 <p><span class="see">你應該看到</span>7 列都填了，失敗也照實寫，不是只寫成功的。週末、假日股價資料日不會變，不算失敗（M4、M5 學過）。</p>
 <p>電腦睡眠或關機、終端機視窗關掉（M0 的 <code>docker run -it --rm</code> 關視窗就停）時，排程都不會跑。開回來之後會不會補跑錯過的那一次，待查證；Windows 睡眠設定的位置，待查證。</p>
-<h4>第 2 段：備份</h4>
+<h3 class="sub">第 2 段：備份</h3>
 <p>備份要放四樣：流程、憑證（還是加密的）、加密金鑰、<code>.n8n-files</code> 的資料檔。n8n 開著也能匯出。</p>
 <p>n8n 的資料放在哪：npx 版在 <code>C:\Users\&lt;你&gt;\.n8n</code>（環境變數 <code>N8N_USER_FOLDER</code> 可以改「家」的位置，n8n 會用它底下的 <code>.n8n</code>）；Docker 版在 volume <code>n8n_data</code>（容器裡的 <code>/home/node/.n8n</code>）。裡面有 <code>database.sqlite</code>（流程、憑證、執行紀錄）和 <code>config</code>（<strong>加密金鑰</strong>）。<code>config</code> 的內容長這樣：<code>{&quot;encryptionKey&quot;: &quot;&lt;一串英數字&gt;&quot;}</code>。</p>
 <ol>
 <li>建一個備份資料夾，日期用當天，例如 <code>D:\n8n-backup\2026-01-05\</code>。<br><span class="see">你應該看到</span>資料夾建好了，是空的。</li>
 </ol>
-<h4>做法：npx</h4>
+<h3 class="sub">做法：npx</h3>
 <ol start="2">
 <li><p>在 PowerShell 匯出流程與憑證（一個流程一個檔）：</p>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-powershell">npx n8n export:workflow --backup --output=D:\n8n-backup\2026-01-05\workflows\
@@ -232,7 +232,7 @@ npx n8n export:credentials --backup --output=D:\n8n-backup\2026-01-05\credential
 <li><p>複製整個 <code>C:\Users\&lt;你&gt;\.n8n-files</code> 到備份資料夾。<br><span class="see">你應該看到</span>備份資料夾裡有 <code>workflows</code>、<code>credentials</code> 兩個資料夾，加上金鑰檔和 <code>.n8n-files</code> 的副本。</p>
 </li>
 </ol>
-<h4>做法：Docker</h4>
+<h3 class="sub">做法：Docker</h3>
 <p>Docker 版本機沒有實測，以下指令與輸出全部待查證。</p>
 <ol start="2">
 <li><p>用 <code>docker exec</code> 匯出，寫進掛載的 <code>.n8n-files</code>（M5），這樣 Windows 看得到：</p>
@@ -250,9 +250,9 @@ docker exec n8n n8n export:credentials --backup --output=/home/node/.n8n-files/b
 <blockquote>
 <p>卡住了？不要用 <code>--decrypted</code>（會把所有 token、密碼用明文寫成檔案）。要照原本的做法匯出，憑證才是加密的。</p>
 </blockquote>
-<h4>第 3 段：隔離還原</h4>
+<h3 class="sub">第 3 段：隔離還原</h3>
 <p>在另一個資料夾、另一個埠還原。下面四種情境（N、M、D、E）都要做過一次。</p>
-<h4>做法：npx</h4>
+<h3 class="sub">做法：npx</h3>
 <ol>
 <li><p>開一個<strong>新的</strong> PowerShell 視窗，設環境變數：</p>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-powershell">$env:N8N_USER_FOLDER=&quot;C:\n8n-restore&quot;
@@ -277,7 +277,7 @@ npx n8n start</code></pre></div>
 <ol start="4">
 <li>打開 <code>http://localhost:5688</code>。第一次開會要求建立擁有者帳號（畫面待查證）。<br><span class="see">你應該看到</span>流程和憑證都在。</li>
 </ol>
-<h4>做法：Docker</h4>
+<h3 class="sub">做法：Docker</h3>
 <p>Docker 版本機沒有實測，以下全部待查證。</p>
 <ol>
 <li><p>建新的 volume、用新的容器名稱，埠換成 5688，並帶入金鑰：</p>
@@ -291,7 +291,7 @@ docker exec n8n-restore n8n import:credentials --separate --input=/backup/creden
 <p><span class="see">你應該看到</span>（待查證）匯入成功；打開 <code>http://localhost:5688</code>，流程和憑證都在。</p>
 </li>
 </ol>
-<h4>四種情境</h4>
+<h3 class="sub">四種情境</h3>
 <p>副本跟正式版讀的是同一個 <code>.n8n-files</code>（npx 版的允許區預設是作業系統家目錄底下的 <code>.n8n-files</code>，跟 n8n 資料放在哪無關）。所以在副本裡只准跑「讀」的流程，不要跑會寫快照、寫 Excel 的流程；要測通知，先把 Telegram 的 chat ID 換成測試用的對象。</p>
 <ul>
 <li><p><strong>N（正常）：帶金鑰匯入。</strong> 到副本手動跑小練習①（只讀檔）。<br><span class="see">你應該看到</span>所有憑證都解得開；小練習①讀到 2 筆。</p>
@@ -326,7 +326,7 @@ npx n8n unpublish:workflow --all</code></pre></div>
 <blockquote>
 <p>卡住了？匯入後流程都沒在跑：正常，匯入會取消 Publish，確認後再自己 <strong>Publish</strong>。</p>
 </blockquote>
-<h3 id="sec-5">小練習①：家用記帳還原</h3>
+<h2 class="sec" id="sec-5">小練習①：家用記帳還原</h2>
 <p>練習備份與還原的完整動作：記帳檔「不見」後，從備份複製回來，再讀一次。</p>
 <table>
 <thead>
@@ -434,7 +434,7 @@ npx n8n unpublish:workflow --all</code></pre></div>
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h3 id="sec-6">小練習②：升級前後試跑</h3>
+</details><h2 class="sec" id="sec-6">小練習②：升級前後試跑</h2>
 <p>升級前，用同一份測試檔在正式版和新版副本各跑一次，比對結果一樣才升級正式版。</p>
 <table>
 <thead>
@@ -543,7 +543,7 @@ npx n8n unpublish:workflow --all</code></pre></div>
   }
 }</code></pre></div>
 </details><p>變形題（換備份位置）：把備份改放另一個地方（隨身碟或另一顆硬碟）。自己訂兩個數字：可以接受損失幾天的資料、多久內要恢復。照第 3 段做一次，計時，寫進 <code>week-log.csv</code> 的備註。（不附素材，自己做。）</p>
-<h3 id="sec-7">看懂執行紀錄</h3>
+<h2 class="sec" id="sec-7">看懂執行紀錄</h2>
 <p>打開 <strong>Executions</strong>，一週裡每天看：</p>
 <ul>
 <li>每條收集流程一天一筆、早報一天一筆。</li>
@@ -553,7 +553,7 @@ npx n8n unpublish:workflow --all</code></pre></div>
 <li>副本裡的 <strong>Executions</strong> 跟正式版分開，在副本跑的不會出現在正式版。</li>
 </ul>
 <p>不能只看有沒有綠燈：還要看每個來源的資料日期、有沒有 ⚠舊資料、列數與欄位對不對。</p>
-<h3 id="sec-8">驗收</h3>
+<h2 class="sec" id="sec-8">驗收</h2>
 <ul>
 <li class="check"> 正常 N。<code>week-log.csv</code> 一週 7 列如實寫（含失敗與補跑）；帶金鑰在副本還原，小練習①讀到 2 筆。</li>
 <li class="check"> 缺資料 M。不帶金鑰還原，看到「Credentials could not be decrypted」，並決定不切換。</li>

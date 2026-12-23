@@ -1,11 +1,11 @@
-<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M2 資料與 Expression｜n8n 生活自動化</title><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M2 資料與 Expression</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod cur" href="m2.html" aria-current="page"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M2｜資料與 Expression</h1><div class="meta"><span class="tag">從全部股票資料挑出自選股，日期和數字都轉好</span><span class="tag">約 2 小時</span><span class="tag">先修：<a href="m1.html">M1</a></span><span class="tag">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</span></div><img class="banner" src="assets/img/m2.webp" alt="" width="1200" height="630"><h3 id="sec-1">成果與先修</h3>
+<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M2 資料與 Expression｜n8n 生活自動化</title><meta name="description" content="n8n 生活自動化 M2：資料與 Expression。從全部股票資料挑出自選股，日期和數字都轉好"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M2 資料與 Expression</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod cur" href="m2.html" aria-current="page"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M2｜資料與 Expression</h1><p class="outcome">從全部股票資料挑出自選股，日期和數字都轉好</p><div class="meta"><span class="tag">約 2 小時</span><span class="tag">先修：<a href="m1.html">M1</a></span></div><p class="tested">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</p><img class="banner" src="assets/img/m2.webp" alt="" width="1200" height="630"><h2 class="sec" id="sec-1">成果與先修</h2>
 <p>從股票測資挑出自選股，把民國日期與字串數字轉成可用的欄位。
 先完成 M1。已經會使用 <strong>Expression</strong> 與多筆資料的人可以從驗收的缺資料與重複情境開始。
 不用新帳號，主線費用 0 元。使用本頁假想股票測資，金額供紀錄與提醒使用。</p>
-<h3 id="sec-2">白話觀念</h3>
+<h2 class="sec" id="sec-2">白話觀念</h2>
 <p>一筆資料是一個 <strong>Item</strong>。一個 Item 裡的陣列可以裝很多筆，先用 <strong>Split Out</strong> 把陣列拆開，後續節點才會逐筆處理。<strong>Filter</strong> 讓符合條件的資料通過。<strong>If</strong> 依條件把資料交到 true 或 false 分支。字串 <code>&quot;2170.00&quot;</code> 要用 <code>Number(...)</code> 轉成數字才能計算，代號 <code>&quot;2330&quot;</code> 保留 <strong>String</strong>。<strong>Expression</strong> 的 <code>$json</code> 代表目前這筆資料。缺值以 <code>null</code> 表示，0 則代表真的有數值零。</p>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-text">手動 → 測資陣列（1 Item，data 內 4 筆）→ Split Out（4 Items）→ Filter（2 Items）→ 整理（2 Items）</code></pre></div>
-<h3 id="sec-3">素材包</h3>
+<h2 class="sec" id="sec-3">素材包</h2>
 <ul>
 <li><a href="files/m2/main-start.json" download>main-start.json</a> 放好手動與四筆測資陣列。</li>
 <li><a href="files/m2/main-done.json" download>main-done.json</a> 是挑出自選股完成版。</li>
@@ -16,7 +16,7 @@
 <li><a href="files/m2/data-dup.json" download>data-dup.json</a> 含兩筆相同的 2330 資料。</li>
 </ul>
 <p>流程檔用 <strong>Import from File</strong> 匯入，位置見版本附頁。三份 <code>data-</code> 測資檔請開啟後複製全部內容，貼到「測資陣列」的 <strong>JSON Output</strong>，這個欄位用來填入整份 JSON。</p>
-<h3 id="sec-4">主線：挑出自選股</h3>
+<h2 class="sec" id="sec-4">主線：挑出自選股</h2>
 <p>把四筆股票測資拆開，挑出 2330 與 2317，再整理日期、數字與有效旗標。</p>
 <table>
 <thead>
@@ -347,7 +347,7 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-5">小練習①：旅費換算</h3>
+</details><h2 class="sec" id="sec-5">小練習①：旅費換算</h2>
 <p>把央行格式的日期與匯率字串整理好，計算 30000 元可換算的美元預算。</p>
 <table>
 <thead>
@@ -524,7 +524,7 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-6">小練習②：家用支出整理</h3>
+</details><h2 class="sec" id="sec-6">小練習②：家用支出整理</h2>
 <p>拆開支出陣列，整理日期與金額，把缺金額的支出送到待補分支。</p>
 <table>
 <thead>
@@ -770,11 +770,11 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-7">看懂執行紀錄</h3>
+</details><h2 class="sec" id="sec-7">看懂執行紀錄</h2>
 <p>打開 <strong>Executions</strong> 選最新一次，沿主線記下筆數 <code>1 → 1 → 4 → 2 → 2</code>。位置見版本附頁。
 打開「整理」的第二個 Item，確認代號是 2317，避免每筆都誤取第一筆。切到 <strong>JSON</strong> 查看 <code>code</code> 保持字串、<code>close</code> 與 <code>change</code> 為數字、<code>valid</code> 為布林值。</p>
 <p>測試缺資料時，查看「測資陣列」的空字串一路如何變成 <code>null</code>。故障時記錄失敗節點與欄位，修正後查看新的執行時間。家用支出流程要分別檢查 true 與 false 的筆數及洗衣精的空值。</p>
-<h3 id="sec-8">驗收</h3>
+<h2 class="sec" id="sec-8">驗收</h2>
 <ul>
 <li class="check"> 正常。主線四筆原始資料拆成 4 個 Items，篩成 2 筆，第一筆日期 <code>2026-11-17</code>、代號字串 <code>2330</code>、價格數字 2170、漲跌數字 -45、<code>valid=true</code>。</li>
 <li class="check"> 正常測資。貼入 <code>data-normal.json</code>，確認拆分與整理都為 2 筆，第二筆代號 2317，並解釋陣列如何變多個 Items。</li>

@@ -1,8 +1,8 @@
-<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M0 準備環境｜n8n 生活自動化</title><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M0 準備環境</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod cur" href="m0.html" aria-current="page"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M0｜準備環境</h1><div class="meta"><span class="tag">在自己電腦開啟 n8n，跑通第一個流程</span><span class="tag">約 1–2 小時</span><span class="tag">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</span></div><img class="banner" src="assets/img/m0.webp" alt="" width="1200" height="630"><h3 id="sec-1">成果與先修</h3>
+<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M0 準備環境｜n8n 生活自動化</title><meta name="description" content="n8n 生活自動化 M0：準備環境。在自己電腦開啟 n8n，跑通第一個流程"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M0 準備環境</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod cur" href="m0.html" aria-current="page"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M0｜準備環境</h1><p class="outcome">在自己電腦開啟 n8n，跑通第一個流程</p><div class="meta"><span class="tag">約 1–2 小時</span></div><p class="tested">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</p><img class="banner" src="assets/img/m0.webp" alt="" width="1200" height="630"><h2 class="sec" id="sec-1">成果與先修</h2>
 <p>在自己電腦開啟 n8n，執行教材流程並找到一次執行的證據。
 沒有先修模組。已經會啟動本機 n8n 的人可以從主線的版本核對與教材檢查流程開始。
 準備一台電腦，主線費用 0 元。不用新帳號連接外部服務，首次啟動需建立 n8n 本機擁有者帳號。</p>
-<h3 id="sec-2">白話觀念</h3>
+<h2 class="sec" id="sec-2">白話觀念</h2>
 <p>開工前先花五分鐘讀這段導讀：自動化是什麼、n8n 跟 <a href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/" target="_blank" rel="noopener noreferrer">28 天 AI 入門</a><span class="dom">tongxiaooppo-boop.github.io</span> 學過的排程差在哪，以及整門課會一直出現的幾個名詞。沒上過 28 天課程也看得懂。</p>
 <p><strong>自動化就是「設定一次，之後照規則自己跑」。</strong>每天早上打開三個網站查股價、匯率、天氣，再整理成一段話傳給家人，這是手動。把這些步驟交給電腦，每天 7 點自己做完、把結果送到手機，這就是自動化。</p>
 <p><strong>大多數自動化可以先拆成三段：觸發 → 處理 → 送出。</strong>觸發是「什麼時候開始」，例如每天 7 點、收到一則訊息。處理是「拿到資料後做什麼」，例如只挑自選股、把民國年換成西元年、漲跌太大才標記。送出是「結果去哪裡」，例如傳到 Telegram、記進 Excel。實際流程也可能分岔、合併，或同時送到好幾個地方。這門課的「生活早報小幫手」就是：每天 7 點觸發 → 抓股價、匯率、警特報、新聞並整理 → 傳到手機、記進 Excel。</p>
@@ -53,7 +53,7 @@
 </ul>
 <p><strong>本模組只做第一步：</strong>在自己電腦啟動 n8n，跑一條 3 個節點的流程。按一次執行，就產生一次執行紀錄。</p>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-text">手動 → 假早報 → 顯示文字</code></pre></div>
-<h3 id="sec-3">素材包</h3>
+<h2 class="sec" id="sec-3">素材包</h2>
 <ul>
 <li><a href="files/m0/main-done.json" download>main-done.json</a> 是主線教材檢查流程。</li>
 <li><a href="files/m0/ex1-done.json" download>ex1-done.json</a> 是採買清單完成版。</li>
@@ -61,7 +61,7 @@
 <li><a href="files/m0/data-broken.json" download>data-broken.json</a> 是故意壞掉的流程檔：格式是 JSON，但裡面沒有任何節點，供故障驗收匯入。</li>
 </ul>
 <p>前三份是流程檔，均可用 <strong>Import from File</strong> 匯入，這個功能會讀取流程 JSON。位置見版本附頁。</p>
-<h3 id="sec-4">主線：開啟 n8n 跑第一個流程</h3>
+<h2 class="sec" id="sec-4">主線：開啟 n8n 跑第一個流程</h2>
 <p>先跑內建範例，再用固定假資料確認教材流程可以執行。</p>
 <table>
 <thead>
@@ -201,7 +201,7 @@
   }
 }
 </code></pre></div>
-</details><div class="tabs"><div class="tab-bar" role="tablist" aria-label="選擇分頁"><button type="button" role="tab" data-tab="1" aria-selected="true">Docker Desktop</button><button type="button" role="tab" data-tab="2" aria-selected="false">npx 備案</button></div><div class="tab" data-tab="1" role="tabpanel"><h4>分頁：Docker Desktop</h4>
+</details><div class="tabs"><div class="tab-bar" role="tablist" aria-label="選擇分頁"><button type="button" role="tab" data-tab="1" aria-selected="true">Docker Desktop</button><button type="button" role="tab" data-tab="2" aria-selected="false">npx 備案</button></div><div class="tab" data-tab="1" role="tabpanel"><h3 class="sub">分頁：Docker Desktop</h3>
 <p>Docker 版尚未實測，實際執行結果（待查證）。以下使用任務指定的官方啟動指令。</p>
 <ol>
 <li><p>安裝並啟動 Docker Desktop。Windows 需準備 WSL2，安裝細節參考本頁官方連結。<br><span class="see">你應該看到</span>Docker Desktop 已啟動。</p>
@@ -219,7 +219,7 @@ docker run -it --rm --name n8n -p 5678:5678 -e GENERIC_TIMEZONE=Asia/Taipei -e T
 <li>開啟 <code>http://localhost:5678</code>，首次啟動時建立本機擁有者帳號，再回到共同操作跑範例與教材檢查流程。<br><span class="see">你應該看到</span>n8n 編輯器，教材檢查流程可輸出指定的 <code>text</code>。</li>
 </ol>
 <p>關掉終端機視窗會停止 n8n，資料留在 <code>n8n_data</code>。重新開機後要啟動 Docker Desktop，重跑上面的 <code>docker run</code> 指令。</p>
-</div><div class="tab" data-tab="2" role="tabpanel"><h4>分頁：npx 備案</h4>
+</div><div class="tab" data-tab="2" role="tabpanel"><h3 class="sub">分頁：npx 備案</h3>
 <p>此路線已實測，作為短期備案。啟動時會警告「在容器外執行已棄用，未來版本會要求 Docker」。</p>
 <ol>
 <li><p>安裝 Node.js 24 LTS，在 PowerShell 執行 <code>node --version</code> 核對。<br><span class="see">你應該看到</span>版本以 <code>v24</code> 開頭。</p>
@@ -236,7 +236,7 @@ npx n8n</code></pre></div>
 <li>開啟 <code>http://localhost:5678</code>，建立本機擁有者帳號，再回到共同操作跑範例與教材檢查流程。<br><span class="see">你應該看到</span>n8n 編輯器，教材檢查流程可輸出指定的 <code>text</code>。</li>
 </ol>
 <p>資料放在作業系統家目錄的 <code>.n8n</code> 資料夾。關閉啟動終端機會停止服務，重新開機後要重跑時區與啟動指令。</p>
-</div></div><h3 id="sec-5">小練習①：採買清單</h3>
+</div></div><h2 class="sec" id="sec-5">小練習①：採買清單</h2>
 <p>執行一條把品項與數量組成一行文字的流程。</p>
 <table>
 <thead>
@@ -369,7 +369,7 @@ npx n8n</code></pre></div>
   }
 }
 </code></pre></div>
-</details><h3 id="sec-6">小練習②：家庭提醒</h3>
+</details><h2 class="sec" id="sec-6">小練習②：家庭提醒</h2>
 <p>執行同一條家庭提醒兩次，分辨資料與執行次數。</p>
 <table>
 <thead>
@@ -499,10 +499,10 @@ npx n8n</code></pre></div>
   }
 }
 </code></pre></div>
-</details><h3 id="sec-7">看懂執行紀錄</h3>
+</details><h2 class="sec" id="sec-7">看懂執行紀錄</h2>
 <p>打開 <strong>Executions</strong>，選剛剛的時間，沿著節點順序查看。記下「假早報」輸出的 <code>name</code>、<code>close</code>、<code>usd</code>，再對照「顯示文字」的輸入與輸出各 1 筆。檢查文字內容也符合預期，綠色勾勾只能告訴你節點有執行成功。</p>
 <p>若有失敗，記錄失敗節點與錯誤訊息。匯入破損 JSON 在建立可執行流程前就失敗，驗收時要比對匯入前後的紀錄數量。</p>
-<h3 id="sec-8">驗收</h3>
+<h2 class="sec" id="sec-8">驗收</h2>
 <ul>
 <li class="check"> 正常。教材檢查流程輸入、輸出各 1 筆，<code>text</code> 與主線指定內容相同。</li>
 <li class="check"> 缺資料。刪除「買米」的 <code>title</code>，記下 <code>line</code> 實際內容，指出缺少標題，恢復後重跑成功。</li>

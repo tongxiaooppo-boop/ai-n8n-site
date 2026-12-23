@@ -1,13 +1,13 @@
-<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M3 判斷、多筆與合併｜n8n 生活自動化</title><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M3 判斷、多筆與合併</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod cur" href="m3.html" aria-current="page"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M3｜判斷、多筆與合併</h1><div class="meta"><span class="tag">漲跌超過門檻才標記，同一則新聞不重複</span><span class="tag">約 2 小時</span><span class="tag">先修：<a href="m2.html">M2</a></span><span class="tag">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</span></div><img class="banner" src="assets/img/m3.webp" alt="" width="1200" height="630"><h3 id="sec-1">成果與先修</h3>
+<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M3 判斷、多筆與合併｜n8n 生活自動化</title><meta name="description" content="n8n 生活自動化 M3：判斷、多筆與合併。漲跌超過門檻才標記，同一則新聞不重複"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M3 判斷、多筆與合併</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod cur" href="m3.html" aria-current="page"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M3｜判斷、多筆與合併</h1><p class="outcome">漲跌超過門檻才標記，同一則新聞不重複</p><div class="meta"><span class="tag">約 2 小時</span><span class="tag">先修：<a href="m2.html">M2</a></span></div><p class="tested">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</p><img class="banner" src="assets/img/m3.webp" alt="" width="1200" height="630"><h2 class="sec" id="sec-1">成果與先修</h2>
 <p>把漲跌達門檻的股票送到標記分支，去掉重複新聞，再把兩人的採買清單接起來。
 先完成 M2。已經會條件分支與多筆資料的人可以從驗收的重複與故障情境開始。
 不用新帳號，主線費用 0 元。股票都是假想測資，只供紀錄與提醒練習。</p>
-<h3 id="sec-2">白話觀念</h3>
+<h2 class="sec" id="sec-2">白話觀念</h2>
 <p><strong>If</strong> 把資料分到 true、false 兩路；<strong>Filter</strong> 只留下符合條件的資料。<strong>Remove Duplicates</strong> 用指定欄位辨認重複，這課只比同一次輸入。<strong>Merge</strong> 的 <strong>Append</strong> 把兩路資料前後接起來。n8n 通常會處理每個 <strong>Item</strong>，這三個練習都不用 Loop。例外如 <strong>RSS Read</strong> 是讀指定網址一次，不是為每筆輸入再讀一次。缺資料用 <code>null</code>，不能當成漲跌為 0。</p>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-text">手動 → 股票陣列 → Split Out → 算漲跌幅 → If（true／false）
 手動 → 新聞陣列 → Split Out → Remove Duplicates → Filter
 手動 → 兩份清單 → Merge（Append）→ Split Out</code></pre></div>
-<h3 id="sec-3">素材包</h3>
+<h2 class="sec" id="sec-3">素材包</h2>
 <ul>
 <li><a href="files/m3/main-start.json" download>main-start.json</a>：主線前三個節點與五筆股票。</li>
 <li><a href="files/m3/main-done.json" download>main-done.json</a>：主線漲跌幅與門檻判斷完成版。</li>
@@ -18,7 +18,7 @@
 <li><a href="files/m3/data-dup.json" download>data-dup.json</a>：兩筆同連結新聞的測資。</li>
 </ul>
 <p>用 <strong>Import from File</strong> 匯入流程，位置見版本附頁。測資檔不是流程；開啟後複製整份內容，貼到對應陣列節點的 <strong>JSON Output</strong>。本課不用憑證。</p>
-<h3 id="sec-4">主線：漲跌超過門檻才標記</h3>
+<h2 class="sec" id="sec-4">主線：漲跌超過門檻才標記</h2>
 <p>從五筆整理後股票計算漲跌幅，挑出漲或跌達 3% 的資料。</p>
 <table>
 <thead>
@@ -298,7 +298,7 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-5">小練習①：新聞不重複</h3>
+</details><h2 class="sec" id="sec-5">小練習①：新聞不重複</h2>
 <p>用連結辨認同一則新聞，再留下標題含「颱風」的資料。</p>
 <table>
 <thead>
@@ -487,7 +487,7 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-6">小練習②：家庭採買合併</h3>
+</details><h2 class="sec" id="sec-6">小練習②：家庭採買合併</h2>
 <p>把阿禾與小嵐的清單前後接起來，再拆成逐項採買資料。</p>
 <table>
 <thead>
@@ -661,10 +661,10 @@
   }
 }
 </code></pre></div>
-</details><h3 id="sec-7">看懂執行紀錄</h3>
+</details><h2 class="sec" id="sec-7">看懂執行紀錄</h2>
 <p>打開 <strong>Executions</strong> 選最新一次，位置見版本附頁。主線記下拆分 5 筆、計算 5 筆、true 2 筆與 false 3 筆。打開 9999，確認 <code>pct=null</code>；不能只看綠燈就以為每筆資料都完整。</p>
 <p>新聞流程核對 <code>5 → 4 → 2</code>，並查看留下來的兩個不同連結。採買流程先看兩邊的輸入，再看合併 2 筆、拆分 5 筆。模式設錯也可能執行成功；要以 <code>who</code> 與實際品項確認結果，修正後檢查新的執行時間。</p>
-<h3 id="sec-8">驗收</h3>
+<h2 class="sec" id="sec-8">驗收</h2>
 <ul>
 <li class="check"> 正常。五筆股票計算後，第一筆 <code>pct=-2.03</code>，true 2 筆、false 3 筆，能說明門檻包含正負兩個方向。</li>
 <li class="check"> 正常 N。貼入 <code>data-normal.json</code>，用前一日收盤 95 為分母，得到 <code>pct=5.26</code>、走 true。</li>

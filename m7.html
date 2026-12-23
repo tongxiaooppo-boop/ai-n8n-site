@@ -1,9 +1,9 @@
-<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M7 Webhook 與子流程｜n8n 生活自動化</title><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M7 Webhook 與子流程</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod cur" href="m7.html" aria-current="page"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M7｜Webhook 與子流程</h1><div class="meta"><span class="tag">在 Telegram 傳「查 2330」就回覆收盤價</span><span class="tag">約 3 小時</span><span class="tag">先修：<a href="m6.html">M6</a></span><span class="tag">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</span></div><img class="banner" src="assets/img/m7.webp" alt="" width="1200" height="630"><h3 id="sec-1">成果與先修</h3>
+<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M7 Webhook 與子流程｜n8n 生活自動化</title><meta name="description" content="n8n 生活自動化 M7：Webhook 與子流程。在 Telegram 傳「查 2330」就回覆收盤價"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M7 Webhook 與子流程</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod" href="m6.html"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod cur" href="m7.html" aria-current="page"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M7｜Webhook 與子流程</h1><p class="outcome">在 Telegram 傳「查 2330」就回覆收盤價</p><div class="meta"><span class="tag">約 3 小時</span><span class="tag">先修：<a href="m6.html">M6</a></span></div><p class="tested">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</p><img class="banner" src="assets/img/m7.webp" alt="" width="1200" height="630"><h2 class="sec" id="sec-1">成果與先修</h2>
 <p>在 Telegram 傳「查 2330」，就回覆這檔股票最近交易日的收盤價（盤後資料，不是即時報價）。
 先完成 M6（要會 <strong>Publish</strong>、設定憑證、用 <strong>Executions</strong> 看紀錄）。已經做過 M5 子流程的人，可以直接從主線第 1 段開始。
 主線第 1、2 段不用新帳號；第 3 段（Telegram）是<strong>進階</strong>（入口 4 個＋子流程 4 個，共 8 個節點），要沿用 M5 的 Telegram Bot，並註冊 ngrok 免費帳號。做不到第 3 段，第 1、2 段做完也算完成本模組的主線。
 費用 0 元（ngrok 免費版要不要綁卡，待查證），時間約 3 小時。股價只供紀錄與提醒，不是投資建議。</p>
-<h3 id="sec-2">白話觀念</h3>
+<h2 class="sec" id="sec-2">白話觀念</h2>
 <p>四件事，各一句話記住：</p>
 <ol>
 <li><strong>Webhook＝流程的門鈴</strong>：別的程式（或你自己用 <code>curl.exe</code>）按一下網址，流程就開始跑，還能把結果回給按門鈴的人（用 <strong>Respond to Webhook</strong> 回覆）。</li>
@@ -12,7 +12,7 @@
 <li><strong>子流程的輸入</strong>：M5 的快照子流程是「整包收下」（<strong>Accept all data</strong>）；這次的查價子流程<strong>只收一個欄位 <code>code</code></strong>。把輸入寫清楚，呼叫的人就知道要給什麼，同一個子流程可以讓 HTTP 入口和 Telegram 入口重用。</li>
 </ol>
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-text">curl.exe 或 Telegram → 入口（驗密語、檢查指令）→ 呼叫查價子流程（只收 code）→ 回覆</code></pre></div>
-<h3 id="sec-3">素材包</h3>
+<h2 class="sec" id="sec-3">素材包</h2>
 <ul>
 <li><a href="files/m7/sub-quote-done.json" download>sub-quote-done.json</a>：查價子流程（4 節點）。</li>
 <li><a href="files/m7/main-http-done.json" download>main-http-done.json</a>：HTTP 入口（5 節點）。</li>
@@ -33,9 +33,9 @@
 <li><code>main-telegram-done.json</code> 要自己選 Telegram 憑證，並把「你的chatID」換成自己的。</li>
 </ul>
 <p>把請求檔下載到同一個資料夾，之後在 PowerShell 先 <code>cd</code> 到那個資料夾再送請求。</p>
-<h3 id="sec-4">主線：傳「查 2330」回覆收盤價</h3>
+<h2 class="sec" id="sec-4">主線：傳「查 2330」回覆收盤價</h2>
 <p>分三段：先做查價子流程，再做 HTTP 入口在自己電腦測，最後（進階）接上 Telegram。</p>
-<h4>第 1 段：查價子流程</h4>
+<h3 class="sub">第 1 段：查價子流程</h3>
 <p>這條流程自己不會啟動，要等別的流程呼叫它才會跑。</p>
 <table>
 <thead>
@@ -232,7 +232,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h4>第 2 段：HTTP 入口，在自己電腦測</h4>
+</details><h3 class="sub">第 2 段：HTTP 入口，在自己電腦測</h3>
 <table>
 <thead>
 <tr>
@@ -472,7 +472,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h4>第 3 段：Telegram 入口（進階）</h4>
+</details><h3 class="sub">第 3 段：Telegram 入口（進階）</h3>
 <p>做完這段，手機就能直接傳「查 2330」。這段要比前面多一些準備，做不到也不影響主線完成。</p>
 <p>為什麼要通道：Telegram 要能從網路連到你電腦的 n8n，而且一定要 HTTPS，<code>localhost</code> 它連不到。用 ngrok 免費版當通道（要註冊；要不要綁卡待查證）。備案是 Cloudflare Quick Tunnel：免帳號，但每次網址都會變，變了就要重設。</p>
 <table>
@@ -675,7 +675,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h3 id="sec-5">小練習①：家庭提醒入口</h3>
+</details><h2 class="sec" id="sec-5">小練習①：家庭提醒入口</h2>
 <p>收到 <code>title</code> 和 <code>when</code> 兩個欄位才整理成一筆提醒草稿，欄位不齊就回 400 拒絕。</p>
 <table>
 <thead>
@@ -887,7 +887,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h3 id="sec-6">小練習②：手機查採買清單</h3>
+</details><h2 class="sec" id="sec-6">小練習②：手機查採買清單</h2>
 <p>一個用 GET 的門鈴：按一下就回一份假的採買清單。</p>
 <table>
 <thead>
@@ -1016,7 +1016,7 @@
   }
 }</code></pre></div>
 </details><p>變形題：在主線「指令對嗎」再加一個條件，只允許你的自選股（例如 2330、2317、0050），其他代號回「這檔不在你的清單」。重點：不在清單就說不在清單，不要回 0 元或空白。（不附素材，自己改。）</p>
-<h3 id="sec-7">看懂執行紀錄</h3>
+<h2 class="sec" id="sec-7">看懂執行紀錄</h2>
 <p>打開 <strong>Executions</strong>，注意四件事：</p>
 <ul>
 <li>正式網址的執行，只在 Executions 看得到，不會顯示在畫布上。</li>
@@ -1025,7 +1025,7 @@
 <li><strong>400 格式錯算成功的一筆</strong>：流程跑完了，只是回了拒絕。打開那一筆，看資料是走 false 那條（「回覆格式錯」）。</li>
 </ul>
 <p>不能只看有沒有綠燈：還要看資料走了哪一條、子流程有沒有被呼叫、回覆的狀態碼對不對。</p>
-<h3 id="sec-8">驗收</h3>
+<h2 class="sec" id="sec-8">驗收</h2>
 <ul>
 <li class="check"> 正常 N。用正式網址送 <code>req-2330.json</code>，回最近交易日收盤價，文字寫明是盤後資料。</li>
 <li class="check"> 缺資料 M。送 <code>req-empty.json</code>，回 400，要求照「查 代號」的格式。</li>

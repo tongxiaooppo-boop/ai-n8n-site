@@ -39,9 +39,12 @@ document.querySelectorAll('.copy').forEach(button => button.addEventListener('cl
 }));
 const tocLinks = [...document.querySelectorAll('.toc a')];
 const targets = tocLinks.map(a => document.getElementById(a.hash.slice(1))).filter(Boolean);
+let pinned = null; // 點目錄後固定亮那一項，直到使用者自己捲動（頁尾的短段落捲不到上方，光看位置會亮錯）
 function markSection() {
   const visible = targets.filter(target => target.getClientRects().length);
-  const active = visible.filter(target => target.getBoundingClientRect().top <= innerHeight * .3).at(-1) || visible[0];
+  if (pinned && pinned.y !== null && Math.abs(scrollY - pinned.y) > 4) pinned = null;
+  const atEnd = scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+  const active = pinned?.target || (atEnd ? visible.at(-1) : visible.filter(target => target.getBoundingClientRect().top <= innerHeight * .3).at(-1)) || visible[0];
   tocLinks.forEach(a => {
     const on = active && a.hash === `#${active.id}`;
     a.classList.toggle('on', !!on);
@@ -49,13 +52,21 @@ function markSection() {
     else a.removeAttribute('aria-current');
   });
 }
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver(markSection, { rootMargin: '0px 0px -70% 0px', threshold: [0, 1] });
-  targets.forEach(target => observer.observe(target));
+let markQueued = false;
+function queueMark() {
+  if (markQueued) return;
+  markQueued = true;
+  requestAnimationFrame(() => { markQueued = false; markSection(); });
 }
+addEventListener('scroll', queueMark, { passive: true });
+addEventListener('resize', queueMark);
 document.querySelectorAll('.toc a').forEach(a => a.addEventListener('click', () => {
   const target = document.getElementById(a.hash.slice(1));
   for (let parent = target?.parentElement; parent; parent = parent.parentElement) if (parent.tagName === 'DETAILS') parent.open = true;
+  if (!target) return;
+  const pin = pinned = { target, y: null };
+  markSection();
+  requestAnimationFrame(() => requestAnimationFrame(() => { pin.y = scrollY; }));
 }));
 markSection();
 // Tab choices apply to every group on the current page.

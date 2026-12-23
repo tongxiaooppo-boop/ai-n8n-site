@@ -1,8 +1,8 @@
-<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M6 錯誤處理與可靠性｜n8n 生活自動化</title><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M6 錯誤處理與可靠性</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod cur" href="m6.html" aria-current="page"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M6｜錯誤處理與可靠性</h1><div class="meta"><span class="tag">來源壞掉時收到提醒，不會傳出空白早報</span><span class="tag">約 2 小時</span><span class="tag">先修：<a href="m5.html">M5</a></span><span class="tag">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</span></div><img class="banner" src="assets/img/m6.webp" alt="" width="1200" height="630"><h3 id="sec-1">成果與先修</h3>
+<!doctype html><html lang="zh-Hant" data-pal="teal"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>M6 錯誤處理與可靠性｜n8n 生活自動化</title><meta name="description" content="n8n 生活自動化 M6：錯誤處理與可靠性。來源壞掉時收到提醒，不會傳出空白早報"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/icon-64.png"><link rel="apple-touch-icon" href="assets/img/icon-180.png"><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">跳到正文</a><header class="topbar"><button type="button" aria-label="打開課表" aria-controls="schedule" aria-expanded="false">☰</button><span>M6 錯誤處理與可靠性</span></header><nav class="nav" id="schedule" aria-label="課表"><a class="brand" href="index.html">n8n 生活自動化</a><div class="series"><div class="stage">系列課程</div><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-tutorial-site/"><b>①</b><span>28 天 AI 入門</span></a><a class="sc cur" href="index.html" aria-current="true"><b>②</b><span>n8n 生活自動化</span></a><a class="sc" href="https://tongxiaooppo-boop.github.io/ai-agent-site/"><b>③</b><span>AI 分身入門</span></a></div><div class="stage">主線（M0–M5 照順序，之後照需要挑）</div><a class="mod" href="m0.html"><b>M0</b><span>準備環境</span></a><a class="mod" href="m1.html"><b>M1</b><span>第一個流程</span></a><a class="mod" href="m2.html"><b>M2</b><span>資料與 Expression</span></a><a class="mod" href="m3.html"><b>M3</b><span>判斷、多筆與合併</span></a><a class="mod" href="m4.html"><b>M4</b><span>API、RSS 與排程</span></a><a class="mod" href="m5.html"><b>M5</b><span>通知、憑證與檔案</span></a><a class="mod cur" href="m6.html" aria-current="page"><b>M6</b><span>錯誤處理與可靠性</span></a><a class="mod" href="m7.html"><b>M7</b><span>Webhook 與子流程</span></a><a class="mod" href="m8.html"><b>M8</b><span>加入 AI（受限用法）</span></a><a class="mod" href="m9.html"><b>M9</b><span>上線與維護</span></a><div class="stage">結業</div><a class="mod" href="final.html"><b>結業專題</b><span>生活題庫</span></a><div class="stage">選修</div><a class="mod" href="opt-a.html"><b>選修 A</b><span>AI Agent</span></a><a class="mod" href="opt-b.html"><b>選修 B</b><span>請 Claude 幫你寫流程</span></a><a class="mod" href="opt-c.html"><b>選修 C</b><span>更多資料來源與工具</span></a><div class="stage">附錄</div><a class="mod" href="version.html"><b>附錄</b><span>版本附頁</span></a></nav><button class="scrim" type="button" aria-label="關閉課表" tabindex="-1" hidden></button><main id="main"><article class="art"><div class="eyebrow">主線（M0–M5 照順序，之後照需要挑）</div><h1>M6｜錯誤處理與可靠性</h1><p class="outcome">來源壞掉時收到提醒，不會傳出空白早報</p><div class="meta"><span class="tag">約 2 小時</span><span class="tag">先修：<a href="m5.html">M5</a></span></div><p class="tested">實測 n8n 2.48.4（2026-11-18）・你的畫面可能略有不同</p><img class="banner" src="assets/img/m6.webp" alt="" width="1200" height="630"><h2 class="sec" id="sec-1">成果與先修</h2>
 <p>來源壞掉時，n8n 會自己再試幾次；真的失敗，手機收到一則「⚠️ 流程失敗」，而不是安靜地送出空的或舊的早報。
 先完成 M5。已經會設定 <strong>Publish</strong> 與 Telegram 憑證的人，可以直接從主線第 2 段開始。
 不用新帳號，沿用 M5 的 Telegram Bot。費用 0 元，時間約 90–120 分鐘。股價與匯率只供紀錄與提醒。</p>
-<h3 id="sec-2">白話觀念</h3>
+<h2 class="sec" id="sec-2">白話觀念</h2>
 <p>四件事，各一句話記住：</p>
 <ol>
 <li><strong>逾時（Timeout）</strong>：等太久就放棄，免得流程卡住。逾時的錯誤訊息是「The connection was aborted, perhaps the server is offline」，不是「timeout」。</li>
@@ -13,7 +13,7 @@
 <div class="code"><button class="copy" type="button">複製</button><pre><code class="language-text">抓資料（Timeout 10 秒 → 失敗就重試，最多 3 次）→ 還是失敗 → 這條流程失敗
                                                           ↓
                     錯誤觸發 → 整理錯誤 → 傳到Telegram（另一條流程，手機收到提醒）</code></pre></div>
-<h3 id="sec-3">素材包</h3>
+<h2 class="sec" id="sec-3">素材包</h2>
 <ul>
 <li><a href="files/m6/main-fx-done.json" download>main-fx-done.json</a>：「匯」收集流程加上逾時與重試（只含關鍵 4 節點）。</li>
 <li><a href="files/m6/main-errwf-done.json" download>main-errwf-done.json</a>：錯誤流程（3 節點：錯誤觸發 → 整理錯誤 → 傳到Telegram）。</li>
@@ -22,9 +22,9 @@
 <li><a href="files/m6/ex2-missing-done.json" download>ex2-missing-done.json</a>：支出缺金額，缺金額版。</li>
 </ul>
 <p>用 <strong>Import from File</strong> 匯入，位置見版本附頁。錯誤流程匯入後要自己選 Telegram 憑證、填 chat ID。小練習①用的是 M4 的模擬來源，要先 <strong>Publish</strong>（M4 已做過；沒做就匯入 <a href="files/common/mock-source.json" download>mock-source.json</a> 並發布）。</p>
-<h3 id="sec-4">主線：來源壞掉時收到提醒</h3>
+<h2 class="sec" id="sec-4">主線：來源壞掉時收到提醒</h2>
 <p>先替收集流程加逾時與重試，再建一條錯誤流程，並接到四條收集流程上。</p>
-<h4>第 1 段：替 M5 的收集流程加逾時與重試</h4>
+<h3 class="sub">第 1 段：替 M5 的收集流程加逾時與重試</h3>
 <p>在你自己的 M5「匯」流程上改這兩處，M5 的「存快照」節點保留；<code>main-fx-done.json</code> 只當對照（它只含前 4 個關鍵節點）。</p>
 <table>
 <thead>
@@ -212,7 +212,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h4>第 2 段：建錯誤流程並接上</h4>
+</details><h3 class="sub">第 2 段：建錯誤流程並接上</h3>
 <p>建一條獨立的流程，專門在別條流程失敗時傳訊息到手機。</p>
 <table>
 <thead>
@@ -339,7 +339,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h3 id="sec-5">小練習①：植物提醒來源故障</h3>
+</details><h2 class="sec" id="sec-5">小練習①：植物提醒來源故障</h2>
 <p>每分鐘到模擬來源要「澆水資料」，來源故意回 503；重試用完仍失敗，錯誤流程就傳通知到手機。</p>
 <table>
 <thead>
@@ -470,7 +470,7 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h3 id="sec-6">小練習②：支出缺金額</h3>
+</details><h2 class="sec" id="sec-6">小練習②：支出缺金額</h2>
 <p>一筆支出若沒有金額，要變成真正的失敗，而不是記成 0 元。</p>
 <table>
 <thead>
@@ -826,12 +826,12 @@
     &quot;executionOrder&quot;: &quot;v1&quot;
   }
 }</code></pre></div>
-</details><h3 id="sec-7">看懂執行紀錄</h3>
+</details><h2 class="sec" id="sec-7">看懂執行紀錄</h2>
 <p>打開 <strong>Executions</strong>。重試的那幾次不會各自一筆紀錄，<strong>整次執行只有一筆</strong>；節點裡是否看得到嘗試次數（待查證）。
 錯誤流程是另一筆獨立紀錄：失敗的流程一筆、「M6 錯誤流程」一筆，要兩筆一起看。
 <strong>Stop And Error</strong> 的節點是紅色，後面不會再跑；先看哪個節點紅、訊息是什麼，再看前一個節點輸出了幾筆。
 不能只看有沒有綠燈：錯誤通知有沒有送到手機，要和紀錄一起確認。</p>
-<h3 id="sec-8">驗收</h3>
+<h2 class="sec" id="sec-8">驗收</h2>
 <ul>
 <li class="check"> 正常 N。主線「匯」照常執行，整理 1 筆、<code>status</code> 是 <code>ok</code>。</li>
 <li class="check"> 缺資料 M。匯入 <code>ex2-missing-done.json</code> 執行：缺金額版失敗，訊息是「支出缺金額：午餐」，不是記成 0 元。</li>
